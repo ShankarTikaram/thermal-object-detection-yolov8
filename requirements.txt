@@ -1,0 +1,3 @@
+# Install the appropriate PyTorch and torchvision wheels first (see README).
+ultralytics==8.3.235
+Pillow>=9.1

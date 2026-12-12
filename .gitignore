@@ -1,0 +1,38 @@
+# Private records and workspace outputs
+/private/
+/.github/modernize/.runtime/
+/data/
+/datasets/
+/runs/
+/weights/
+/outputs/
+/Ultralytics/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+*.engine
+*.cache
+*.zip
+*.pdf
+
+# Local settings and credentials
+.vscode/
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+secrets*.json
+
+# Environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+*.tmp
+.DS_Store
+Thumbs.db

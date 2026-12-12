@@ -1,0 +1,125 @@
+{
+  "status": "historical_not_independently_reproduced",
+  "source": {
+    "original_notebook": "yolo.ipynb",
+    "sha256": "83f965c994b731d0681a041cf833918659f4bae42422b769c7b608ecd6520ca2",
+    "cell_numbers": "one-based, including Markdown",
+    "training_cell": 19,
+    "validation_cells": [
+      21,
+      31
+    ],
+    "detailed_metrics_cell": 32
+  },
+  "environment": {
+    "platform": "Google Colab",
+    "gpu": "NVIDIA Tesla T4",
+    "python": "3.12.12",
+    "pytorch": "2.9.0+cu126",
+    "ultralytics": "8.3.235"
+  },
+  "training": {
+    "initial_checkpoint": "yolov8s.pt",
+    "pretraining": "COCO detection",
+    "imgsz": 416,
+    "batch": 16,
+    "epochs_requested": 50,
+    "epochs_completed": 13,
+    "best_epoch": 3,
+    "patience": 10,
+    "optimizer_requested": "auto",
+    "optimizer_selected": "AdamW",
+    "initial_learning_rate_selected": 0.001667,
+    "momentum_logged": 0.9,
+    "amp": true,
+    "deterministic": true,
+    "seed": 0,
+    "workers": 8,
+    "cos_lr": false,
+    "train_augmentation_settings": {
+      "mosaic": 1,
+      "close_mosaic": 10,
+      "mixup": 0,
+      "fliplr": 0.5,
+      "hsv_h": 0.015,
+      "hsv_s": 0.7,
+      "hsv_v": 0.4,
+      "scale": 0.5,
+      "translate": 0.1,
+      "albumentations_logged": [
+        "Blur",
+        "MedianBlur",
+        "ToGray",
+        "CLAHE"
+      ]
+    }
+  },
+  "test": {
+    "split": "test",
+    "checkpoint": "best.pt",
+    "images": 20,
+    "instances": 27,
+    "background_images": 2,
+    "metric_unit": "fraction",
+    "overall": {
+      "mean_precision": 0.877,
+      "mean_recall": 0.8313,
+      "map50": 0.8687,
+      "map50_95": 0.7023,
+      "f1_harmonic_of_mean_precision_recall": 0.8535
+    },
+    "per_class": [
+      {
+        "id": 0,
+        "name": "dog",
+        "instances": 11,
+        "precision": 0.754,
+        "recall": 0.7273,
+        "ap50": 0.8016,
+        "ap50_95": 0.7095,
+        "f1_calculated": 0.7404
+      },
+      {
+        "id": 1,
+        "name": "person",
+        "instances": 16,
+        "precision": 1,
+        "recall": 0.9354,
+        "ap50": 0.9357,
+        "ap50_95": 0.6952,
+        "f1_calculated": 0.9666
+      }
+    ],
+    "timings_ms_per_image": [
+      {
+        "cell": 21,
+        "preprocess": 2.6,
+        "inference": 18,
+        "postprocess": 1.6
+      },
+      {
+        "cell": 31,
+        "preprocess": 7.6,
+        "inference": 9.2,
+        "postprocess": 4.9
+      }
+    ]
+  },
+  "figures": [
+    {
+      "file": "assets/training-samples.png",
+      "cell": 15,
+      "sha256": "bff8c81adb23e36cf90c91a3102a7619127d1685d2975e3219fcfd369dd53d64"
+    },
+    {
+      "file": "assets/test-predictions.png",
+      "cell": 23,
+      "sha256": "79451593d6bc32296b8286590f176d814e0f53983c9430b262a1192f15db15a0"
+    },
+    {
+      "file": "assets/training-curves.png",
+      "cell": 25,
+      "sha256": "e42a4e6ee98d043b571246845eecce5175841565d2e6f79a92229f5913e95e28"
+    }
+  ]
+}

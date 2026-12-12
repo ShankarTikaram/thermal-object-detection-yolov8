@@ -1,0 +1,11 @@
+# Proposed local defaults for a 4 GB RTX 3050. See results/ for the Colab run.
+imgsz = 416
+batch = 4
+epochs = 50
+patience = 10
+workers = 0
+device = "0"
+amp = true
+optimizer = "auto"
+seed = 0
+deterministic = true

@@ -1,0 +1,8 @@
+# Roboflow Thermal Dogs and People v1 export layout.
+image_size = 416
+names = ["dog", "person"]
+
+[splits]
+train = "train"
+val = "valid"
+test = "test"
