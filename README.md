@@ -15,7 +15,18 @@ An object detection pipeline for localizing dogs and people in color-mapped ther
 
 ## Problem and approach
 
-Detect both **what** is in a thermal image and **where** it appears. Thermal infrared imagery can provide object contrast in low visible light. The pipeline validates the dataset, fine-tunes YOLOv8s, produces bounding boxes and class scores, and evaluates detections with Intersection over Union (IoU).
+Conventional visible-light cameras can struggle to capture enough detail for object detection in low-light and nighttime scenes. Thermal infrared cameras detect emitted radiation, revealing temperature contrast even in darkness.
+
+This project explores deep learning-based object detection in thermal imagery by fine-tuning a COCO-pretrained YOLOv8s model to detect and localize people and dogs. The pipeline validates the dataset, produces bounding boxes and class scores, and evaluates detections with Intersection over Union (IoU).
+
+### Potential applications
+
+- Nighttime monitoring
+- Wildlife observation
+- Search and rescue
+- Intelligent surveillance systems
+
+The recorded evaluation covers 20 held-out images. Each application would require separate deployment validation.
 
 **Stack** · Python, PyTorch, Ultralytics YOLOv8, CUDA, NumPy, Matplotlib, Jupyter, Google Colab, Conda, Git, and VS Code.
 
